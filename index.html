@@ -517,6 +517,14 @@
             transition: width 0.3s ease;
         }
         .nav-links a:hover::after { width: 100%; }
+        .hero-content h1 span {
+            display: inline-block;
+            animation: nameSlide 2.5s ease-in-out infinite;
+        }
+        @keyframes nameSlide {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(28px); }
+        }
     </style>
 </head>
 <body>
